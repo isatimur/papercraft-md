@@ -1,0 +1,17 @@
+{
+  "title": "Lantern Pins · matchbox pack",
+  "style": "sleeve-tray",
+  "units": "mm",
+  "length": 72,
+  "width": 44,
+  "depth": 14,
+  "thickness": 0.35,
+  "panels": {
+    "top": { "text": "LANTERN PINS", "color": "#1d5fc4" },
+    "front": { "text": "Set of three" },
+    "tray-base": { "text": "Push here" }
+  },
+  "note": "Lantern Pins · hello@lanternpins.example.com",
+  "theme": "sketch",
+  "paper": "a4"
+}

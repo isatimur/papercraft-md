@@ -1,0 +1,54 @@
+{
+  "name": "papercraft-md",
+  "version": "0.1.0",
+  "description": "Give your agent the inside size of a box, get a dieline to print, cut and fold. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "papercraft-md": "cli/papercraft-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "skill-kit check",
+    "print-check": "skill-kit print-check",
+    "site": "node scripts/build-site.mjs",
+    "og": "skill-kit og",
+    "shots": "skill-kit shots"
+  },
+  "devDependencies": {
+    "skill-kit": "github:isatimur/skill-kit#v1"
+  },
+  "skill-kit": {
+    "iconBg": "#0f5a43"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/papercraft-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/papercraft-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/papercraft-md/issues"
+  },
+  "license": "MIT"
+}

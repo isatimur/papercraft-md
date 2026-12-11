@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>papercraft</title>
+  <rect width="64" height="64" rx="12" fill="#0f5a43"/>
+  <path d="M22 10h20v12h12v20H42v12H22V42H10V22h12z" fill="#f4f0e7" stroke="#1d1b17" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 22h20v20H22z" fill="none" stroke="#c8570d" stroke-width="3" stroke-dasharray="5 3"/>
+</svg>

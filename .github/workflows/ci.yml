@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    # Tests on Node 20, 22 and 24, then the repo check. The jobs live in skill-kit.
+    uses: isatimur/skill-kit/.github/workflows/product-ci.yml@v1
+    with:
+      example-loop: |
+        for f in examples/*.json; do
+          node cli/papercraft-md.mjs validate "$f"
+          node cli/papercraft-md.mjs render "$f" --out "$RUNNER_TEMP/$(basename "${f%.json}").html"
+        done

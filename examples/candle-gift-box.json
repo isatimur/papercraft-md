@@ -1,0 +1,18 @@
+{
+  "title": "Ember & Wick · 灯りのギフト",
+  "style": "gift-box",
+  "units": "mm",
+  "length": 85,
+  "width": 85,
+  "depth": 70,
+  "lidDepth": 25,
+  "thickness": 0.5,
+  "panels": {
+    "lid": { "text": "ありがとう" },
+    "lid-front": { "text": "Ember & Wick" },
+    "front": { "text": "No. 4 · cedar" }
+  },
+  "note": "Two parts: glue the tabs of the base first, then the lid.",
+  "theme": "studio",
+  "paper": "a4"
+}

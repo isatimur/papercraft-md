@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="174.6mm" height="167mm" viewBox="0 0 174.6 167">
+<title>Juniper &amp; Salt · guest soap</title>
+<desc>Dieline at true size: 1 unit is 1 mm. Red solid lines are cuts. Blue dashed lines are folds. Grey areas take glue.</desc>
+<g id="box" transform="translate(10 10)">
+<g id="colour"><polygon points="84.3,13 88.69,16.39 93.09,19.13 97.48,21.33 101.88,23.06 106.27,24.37 110.66,25.28 115.06,25.82 119.45,26 123.84,25.82 128.24,25.28 132.63,24.37 137.02,23.06 141.42,21.33 145.81,19.13 150.21,16.39 154.6,13 154.6,134 150.21,130.61 145.81,127.87 141.42,125.67 137.02,123.94 132.63,122.63 128.24,121.72 123.84,121.18 119.45,121 115.06,121.18 110.66,121.72 106.27,122.63 101.88,123.94 97.48,125.67 93.09,127.87 88.69,130.61 84.3,134" fill="#dfe9e2"/></g>
+<g id="glue"><polygon fill="#9aa0a6" fill-opacity="0.25" stroke="none"  points="14,119.5 0,116.5 0,30.5 14,27.5"/></g>
+<g id="fold"><path fill="none" stroke="#1f5fd0" stroke-width="0.25" stroke-dasharray="2 1.2" d="M14 119.5L14 27.5"/><path fill="none" stroke="#1f5fd0" stroke-width="0.25" stroke-dasharray="2 1.2" d="M84.3 13L84.3 134"/><path fill="none" stroke="#1f5fd0" stroke-width="0.25" stroke-dasharray="2 1.2" d="M14 13A54.02 54.02 0 0 0 84.3 13"/><path fill="none" stroke="#1f5fd0" stroke-width="0.25" stroke-dasharray="2 1.2" d="M14 134A54.02 54.02 0 0 1 84.3 134"/><path fill="none" stroke="#1f5fd0" stroke-width="0.25" stroke-dasharray="2 1.2" d="M84.3 13A54.02 54.02 0 0 0 154.6 13"/><path fill="none" stroke="#1f5fd0" stroke-width="0.25" stroke-dasharray="2 1.2" d="M84.3 134A54.02 54.02 0 0 1 154.6 134"/></g>
+<g id="cut"><path fill="none" stroke="#e02020" stroke-width="0.25" stroke-linejoin="round" d="M14 13A54.02 54.02 0 0 1 84.3 13A54.02 54.02 0 0 1 154.6 13L154.6 134A54.02 54.02 0 0 1 84.3 134A54.02 54.02 0 0 1 14 134L14 119.5L0 116.5L0 30.5L14 27.5L14 13Z"/></g>
+<g id="artwork"><text fill="#111111" font-family="Helvetica, Arial, sans-serif" font-weight="700" data-panel="back" transform="translate(49.15 73.5) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="6.56">Savon à la main</text><text fill="#111111" font-family="Helvetica, Arial, sans-serif" font-weight="700" data-panel="front" transform="translate(119.45 73.5) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="7.03" style="fill:#111111">Juniper &amp; Salt</text></g>
+</g>
+</svg>

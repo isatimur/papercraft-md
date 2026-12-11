@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Papercraft",
+      "description": "Give your agent the inside size of a box, get a dieline to print, cut and fold.",
+      "skills": ["papercraft-md"]
+    }
+  ]
+}

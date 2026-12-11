@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="ok" data-pw="297" data-ph="210" data-sheets="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Pins · matchbox pack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9dcd6;display:flex;flex-direction:column;align-items:center;gap:10mm;padding:10mm 4mm}
+.sheet{--ink:#151515;--paper:#fff;--cut:#151515;--fold:#151515;--glue:#151515;--dim:#444;--accent:#0a7d55;
+  position:relative;flex:none;width:var(--pw);height:var(--ph);padding:8mm;display:grid;
+  grid-template-rows:21mm minmax(0,1fr) 9mm;gap:2.5mm;overflow:hidden;
+  background:var(--paper);color:var(--ink);font-size:3.1mm;line-height:1.25;box-shadow:0 .4mm 1mm rgba(0,0,0,.12),0 4mm 12mm rgba(0,0,0,.16)}
+.sheet-tile{grid-template-rows:8mm minmax(0,1fr) 8mm;gap:2mm}
+.pc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm;min-height:0;overflow:hidden}
+.pc-titles{min-width:0;flex:1 1 auto}
+.pc-kicker,.pc-title,.pc-meta,.pc-note,.pc-where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-kicker{font-size:2.9mm;font-weight:600}
+.pc-title{font-size:6.2mm;line-height:1.12;font-weight:700}
+.pc-title span{font-weight:400}
+.pc-meta{font-size:3.1mm}
+.pc-legend{flex:none;display:grid;gap:1.1mm;padding:2mm 3mm;border:.3mm solid currentColor;border-radius:1mm;font-size:2.8mm;line-height:1.2}
+.pc-legend div{display:flex;align-items:center;gap:2.5mm;white-space:nowrap}
+.pc-legend svg{width:11mm;height:3.4mm;flex:none;overflow:visible}
+.pc-draw{min-height:0;min-width:0;display:flex;align-items:center;justify-content:center}
+.pc-svg{display:block;overflow:hidden;font-family:inherit}
+.pc-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:6mm;font-size:2.7mm;min-height:0;overflow:hidden}
+.pc-scale{display:flex;align-items:flex-end;gap:2.5mm;flex:none;white-space:nowrap}
+.pc-scalebar{display:block;flex:none;height:2.2mm;border:.25mm solid currentColor;background:repeating-linear-gradient(90deg,currentColor 0 10mm,transparent 10mm 20mm)}
+.pc-note{flex:1 1 auto;min-width:0;text-align:center}
+.pc-page{flex:none;white-space:nowrap}
+.pc-strip{display:flex;align-items:center;justify-content:space-between;gap:5mm;font-size:2.9mm;min-height:0;overflow:hidden}
+.pc-where{min-width:0}
+.pc-where b{font-weight:700}
+.pc-map{flex:none;display:grid;gap:.5mm}
+.pc-map i{display:block;width:3.4mm;height:2.6mm;border:.25mm solid currentColor}
+.pc-map i.on{background:currentColor}
+.pc-cut{fill:none;stroke:var(--cut);stroke-width:calc(.5px / var(--s,1));stroke-linejoin:round;stroke-linecap:round}
+.pc-fold{fill:none;stroke:var(--fold);stroke-width:calc(.3px / var(--s,1));stroke-dasharray:calc(2.2px / var(--s,1)) calc(1.5px / var(--s,1))}
+.pc-glue{stroke:none}
+.pc-hatch{stroke:var(--glue);stroke-width:.3px}
+.pc-hatch-bg{fill:var(--glue-bg,transparent)}
+.pc-art{fill:var(--ink);font-weight:700;letter-spacing:.02em}
+.pc-label{fill:var(--dim);letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.pc-dim,.pc-ext{stroke:var(--dim);stroke-width:.2px;fill:none}
+.pc-arrow{fill:var(--dim)}
+.pc-dimtext{fill:var(--ink);font-size:2.9px}
+.pc-caption{fill:var(--ink);font-size:calc(3.3px / var(--s,1));font-weight:700}
+.pc-join{stroke:var(--accent);stroke-width:.25px;stroke-dasharray:4 1.2 .6 1.2;fill:none}
+.pc-mark circle{fill:none;stroke:var(--accent);stroke-width:.25px}
+.pc-mark line{stroke:var(--accent);stroke-width:.25px}
+.pc-tilebox{fill:none;stroke:var(--accent);stroke-width:calc(.3px / var(--s,1));stroke-dasharray:calc(3px / var(--s,1)) calc(1.4px / var(--s,1))}
+.pc-tileno{fill:var(--accent);font-size:calc(5px / var(--s,1));font-weight:700}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .sheet{zoom:.42}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+body.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:32px;padding:32px 16px}
+@media print{
+  html,body{background:none}
+  body{display:block;padding:0}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always;break-inside:avoid}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-blueprint{--paper:#14386a;--ink:#eef4ff;--cut:#ffffff;--fold:#a9d4ff;--glue:#a9d4ff;--glue-bg:rgba(255,255,255,.07);--dim:#c3d9f5;--accent:#ffd34d;
+  font-family:"IBM Plex Mono","Noto Sans Arabic","Noto Sans JP",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  background-image:linear-gradient(rgba(255,255,255,.08) .2mm,transparent .2mm),linear-gradient(90deg,rgba(255,255,255,.08) .2mm,transparent .2mm);
+  background-size:5mm 5mm;background-position:3mm 3mm}
+.theme-blueprint .pc-head{flex-direction:row-reverse;align-items:stretch}
+.theme-blueprint .pc-titles{flex:0 1 auto;border:.3mm solid var(--ink);padding:1.4mm 3mm;background-color:#14386a}
+.theme-blueprint .pc-kicker{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:2.4mm}
+.theme-blueprint .pc-title{text-transform:uppercase;letter-spacing:.05em;font-size:4.6mm;font-weight:600;margin:.4mm 0 .6mm}
+.theme-blueprint .pc-meta{font-size:2.5mm;text-transform:uppercase;letter-spacing:.03em}
+.theme-blueprint .pc-legend{border-radius:0;background-color:#14386a;text-transform:uppercase;font-size:2.4mm;letter-spacing:.04em}
+.theme-blueprint .pc-foot,.theme-blueprint .pc-strip{text-transform:uppercase;font-size:2.4mm;letter-spacing:.04em}
+.theme-blueprint .pc-dimtext{font-size:2.6px}
+.theme-blueprint .pc-art{font-weight:600}
+
+</style>
+</head>
+<body>
+<section class="sheet theme-blueprint" style="--pw:297mm;--ph:210mm;--s:1" data-kind="full">
+<header class="pc-head"><div class="pc-titles"><p class="pc-kicker" dir="auto">Lantern Pins · matchbox pack</p><h1 class="pc-title" dir="ltr">Sleeve and tray <span>(dieline)</span></h1><p class="pc-meta" dir="ltr">Inside (L × W × D): 72 × 44 × 14 mm</p><p class="pc-meta" dir="ltr">Units: millimetres (mm) · Paper: 0.4 mm · Arrows run fold to fold</p></div><div class="pc-legend" dir="ltr">
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><line class="pc-cut" x1="0" y1="1.7" x2="11" y2="1.7"/></svg><span>Cut line (cut)</span></div>
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><line class="pc-fold" x1="0" y1="1.7" x2="11" y2="1.7"/></svg><span>Fold line (fold)</span></div>
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><defs><pattern id="hatch-dp0l" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs><rect class="pc-glue" fill="url(#hatch-dp0l)" x="0" y="0" width="11" height="3.4"/><rect class="pc-ext" x="0" y="0" width="11" height="3.4"/></svg><span>Glue flap (glue)</span></div>
+
+</div></header>
+<div class="pc-draw"><svg class="pc-svg" data-true="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 281 159" width="281mm" height="159mm" direction="ltr" role="img" aria-label="Sleeve and tray dieline">
+<defs><pattern id="hatch-dp0" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs>
+<g transform="translate(47.6 11.7)"><text class="pc-caption" x="0" y="-2.2">Sleeve</text><g class="pc-net"><g class="pc-fills"><polygon points="0,7.6 73.4,7.6 73.4,53.15 0,53.15" fill="#1d5fc4"/></g>
+<g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp0)" points="0,7.6 2.66,0 70.74,0 73.4,7.6"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M0 7.6L73.4 7.6"/><path class="pc-fold" d="M0 53.15L73.4 53.15"/><path class="pc-fold" d="M0 68.35L73.4 68.35"/><path class="pc-fold" d="M0 113.9L73.4 113.9"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M0 7.6L2.66 0L70.74 0L73.4 7.6L73.4 129.1L0 129.1L0 7.6Z"/></g>
+<g class="pc-arts"><text class="pc-art" data-panel="top" transform="translate(36.7 30.38) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="8.56" style="fill:#ffffff">LANTERN PINS</text><text class="pc-art" data-panel="front" transform="translate(36.7 60.75) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="4.56">Set of three</text><text class="pc-label" transform="translate(36.7 91.13) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Bottom</text><text class="pc-label" transform="translate(36.7 121.5) rotate(180)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Side</text></g></g><g class="pc-dims"><line class="pc-ext" x1="0" y1="130.3" x2="0" y2="135.1"/><line class="pc-ext" x1="73.4" y1="130.3" x2="73.4" y2="135.1"/><line class="pc-dim" x1="0" y1="133.6" x2="73.4" y2="133.6"/><polygon class="pc-arrow" points="0,133.6 2,132.9 2,134.3"/><polygon class="pc-arrow" points="73.4,133.6 71.4,134.3 71.4,132.9"/><text class="pc-dimtext" x="36.7" y="137.5" text-anchor="middle">73.4 mm</text><line class="pc-ext" x1="-1.2" y1="0" x2="-6" y2="0"/><line class="pc-ext" x1="-1.2" y1="7.6" x2="-6" y2="7.6"/><line class="pc-ext" x1="-1.2" y1="53.15" x2="-6" y2="53.15"/><line class="pc-ext" x1="-1.2" y1="68.35" x2="-6" y2="68.35"/><line class="pc-ext" x1="-1.2" y1="113.9" x2="-6" y2="113.9"/><line class="pc-ext" x1="-1.2" y1="129.1" x2="-6" y2="129.1"/><line class="pc-dim" x1="-4.5" y1="0" x2="-4.5" y2="7.6"/><polygon class="pc-arrow" points="-4.5,0 -3.8,2 -5.2,2"/><polygon class="pc-arrow" points="-4.5,7.6 -5.2,5.6 -3.8,5.6"/><text class="pc-dimtext" x="-6.7" y="3.8" text-anchor="end" dominant-baseline="central">7.6 mm</text><line class="pc-dim" x1="-4.5" y1="7.6" x2="-4.5" y2="53.15"/><polygon class="pc-arrow" points="-4.5,7.6 -3.8,9.6 -5.2,9.6"/><polygon class="pc-arrow" points="-4.5,53.15 -5.2,51.15 -3.8,51.15"/><text class="pc-dimtext" x="-6.7" y="30.38" text-anchor="end" dominant-baseline="central">45.6 mm</text><line class="pc-dim" x1="-4.5" y1="53.15" x2="-4.5" y2="68.35"/><polygon class="pc-arrow" points="-4.5,53.15 -3.8,55.15 -5.2,55.15"/><polygon class="pc-arrow" points="-4.5,68.35 -5.2,66.35 -3.8,66.35"/><text class="pc-dimtext" x="-6.7" y="60.75" text-anchor="end" dominant-baseline="central">15.2 mm</text><line class="pc-dim" x1="-4.5" y1="68.35" x2="-4.5" y2="113.9"/><polygon class="pc-arrow" points="-4.5,68.35 -3.8,70.35 -5.2,70.35"/><polygon class="pc-arrow" points="-4.5,113.9 -5.2,111.9 -3.8,111.9"/><text class="pc-dimtext" x="-6.7" y="91.13" text-anchor="end" dominant-baseline="central">45.6 mm</text><line class="pc-dim" x1="-4.5" y1="113.9" x2="-4.5" y2="129.1"/><polygon class="pc-arrow" points="-4.5,113.9 -3.8,115.9 -5.2,115.9"/><polygon class="pc-arrow" points="-4.5,129.1 -5.2,127.1 -3.8,127.1"/><text class="pc-dimtext" x="-6.7" y="121.5" text-anchor="end" dominant-baseline="central">15.2 mm</text></g></g>
+<g transform="translate(150.5 39.9)"><text class="pc-caption" x="0" y="-2.2">Tray</text><g class="pc-net"><g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp0)" points="14.18,13.53 1,12.53 1,3.1 14.18,0.6"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="87.23,0.6 100.4,3.1 100.4,12.53 87.23,13.53"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="87.23,59.18 100.4,60.18 100.4,69.6 87.23,72.1"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="14.18,72.1 1,69.6 1,60.18 14.18,59.18"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M14.18 13.53L14.18 0.6"/><path class="pc-fold" d="M87.23 0.6L87.23 13.53"/><path class="pc-fold" d="M14.18 14.18L87.23 14.18"/><path class="pc-fold" d="M87.23 14.18L87.23 58.53"/><path class="pc-fold" d="M87.23 59.18L87.23 72.1"/><path class="pc-fold" d="M14.18 72.1L14.18 59.18"/><path class="pc-fold" d="M87.23 58.53L14.18 58.53"/><path class="pc-fold" d="M14.18 58.53L14.18 14.18"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M14.18 14.18L14.18 13.53L1 12.53L1 3.1L14.18 0.6L14.18 0L87.23 0L87.23 0.6L100.4 3.1L100.4 12.53L87.23 13.53L87.23 14.18L101.4 14.18L101.4 58.53L87.23 58.53L87.23 59.18L100.4 60.18L100.4 69.6L87.23 72.1L87.23 72.7L14.18 72.7L14.18 72.1L1 69.6L1 60.18L14.18 59.18L14.18 58.53L0 58.53L0 14.18L14.18 14.18Z"/></g>
+<g class="pc-arts"><text class="pc-label" transform="translate(50.7 7.09) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Back</text><text class="pc-label" transform="translate(94.31 36.35) rotate(90)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Right</text><text class="pc-label" transform="translate(50.7 65.61) rotate(180)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Front</text><text class="pc-label" transform="translate(7.09 36.35) rotate(270)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Left</text><text class="pc-art" data-panel="tray-base" transform="translate(50.7 36.35) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="11.36">Push here</text></g></g><g class="pc-dims"><line class="pc-ext" x1="0" y1="73.9" x2="0" y2="78.7"/><line class="pc-ext" x1="14.18" y1="73.9" x2="14.18" y2="78.7"/><line class="pc-ext" x1="87.23" y1="73.9" x2="87.23" y2="78.7"/><line class="pc-ext" x1="101.4" y1="73.9" x2="101.4" y2="78.7"/><line class="pc-dim" x1="0" y1="77.2" x2="14.18" y2="77.2"/><polygon class="pc-arrow" points="0,77.2 2,76.5 2,77.9"/><polygon class="pc-arrow" points="14.18,77.2 12.18,77.9 12.18,76.5"/><text class="pc-dimtext" x="7.09" y="81.1" text-anchor="middle">14.2 mm</text><line class="pc-dim" x1="14.18" y1="77.2" x2="87.23" y2="77.2"/><polygon class="pc-arrow" points="14.18,77.2 16.18,76.5 16.18,77.9"/><polygon class="pc-arrow" points="87.23,77.2 85.23,77.9 85.23,76.5"/><text class="pc-dimtext" x="50.7" y="81.1" text-anchor="middle">73.1 mm</text><line class="pc-dim" x1="87.23" y1="77.2" x2="101.4" y2="77.2"/><polygon class="pc-arrow" points="87.23,77.2 89.23,76.5 89.23,77.9"/><polygon class="pc-arrow" points="101.4,77.2 99.4,77.9 99.4,76.5"/><text class="pc-dimtext" x="94.31" y="81.1" text-anchor="middle">14.2 mm</text><line class="pc-ext" x1="-1.2" y1="0" x2="-6" y2="0"/><line class="pc-ext" x1="-1.2" y1="14.18" x2="-6" y2="14.18"/><line class="pc-ext" x1="-1.2" y1="58.53" x2="-6" y2="58.53"/><line class="pc-ext" x1="-1.2" y1="72.7" x2="-6" y2="72.7"/><line class="pc-dim" x1="-4.5" y1="0" x2="-4.5" y2="14.18"/><polygon class="pc-arrow" points="-4.5,0 -3.8,2 -5.2,2"/><polygon class="pc-arrow" points="-4.5,14.18 -5.2,12.18 -3.8,12.18"/><text class="pc-dimtext" x="-6.7" y="7.09" text-anchor="end" dominant-baseline="central">14.2 mm</text><line class="pc-dim" x1="-4.5" y1="14.18" x2="-4.5" y2="58.53"/><polygon class="pc-arrow" points="-4.5,14.18 -3.8,16.18 -5.2,16.18"/><polygon class="pc-arrow" points="-4.5,58.53 -5.2,56.53 -3.8,56.53"/><text class="pc-dimtext" x="-6.7" y="36.35" text-anchor="end" dominant-baseline="central">44.3 mm</text><line class="pc-dim" x1="-4.5" y1="58.53" x2="-4.5" y2="72.7"/><polygon class="pc-arrow" points="-4.5,58.53 -3.8,60.53 -5.2,60.53"/><polygon class="pc-arrow" points="-4.5,72.7 -5.2,70.7 -3.8,70.7"/><text class="pc-dimtext" x="-6.7" y="65.61" text-anchor="end" dominant-baseline="central">14.2 mm</text></g></g>
+</svg></div>
+<footer class="pc-foot"><div class="pc-scale" dir="ltr"><span class="pc-scalebar" data-mm="100" style="width:100mm"></span><span>100 mm at 100%</span></div><p class="pc-note" dir="auto">Lantern Pins · hello@lanternpins.example.com</p><p class="pc-page" dir="ltr">Sheet 1 of 1 · A4 landscape</p></footer>
+</section>
+</body>
+</html>

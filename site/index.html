@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papercraft · Give your agent the inside size of a box, get a dieline to print, cut and fold.</title>
+<meta name="description" content="Give your agent the inside size of a box, get a dieline to print, cut and fold. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/papercraft-md/">
+<meta name="theme-color" content="#fbf8f1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Papercraft">
+<meta property="og:description" content="Give your agent the inside size of a box, get a dieline to print, cut and fold.">
+<meta property="og:url" content="https://isatimur.github.io/papercraft-md/">
+<meta property="og:image" content="https://isatimur.github.io/papercraft-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Papercraft: a tuck-end box dieline with cut lines, fold lines and a glue flap on a green cutting mat.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+  <section class="hero">
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="wordmark" href="./" aria-label="Papercraft home">papercraft</a>
+        <nav aria-label="Sections">
+          <ul class="nav">
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#themes">Themes</a></li>
+            <li><a href="#examples">Examples</a></li>
+            <li><a href="#install">Install</a></li>
+            <li><a href="https://github.com/isatimur/papercraft-md">GitHub</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill</p>
+        <h1>papercraft</h1>
+        <p class="sub">Give your agent the inside size of a box, get a dieline to print, cut and fold.</p>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="tagline">Measure, fold, ship.</p>
+        <div class="cta">
+          <a class="btn" href="https://github.com/isatimur/papercraft-md">View on GitHub</a>
+          <a class="btn btn-quiet" href="#install">Install the skill</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/papercraft-md render box.json</code></p>
+      </div>
+      <div class="mat-wrap">
+        <div class="mat">
+          <a href="examples/tea-tuck-box-kraft.html"><img src="shots/kraft.jpg" width="2248" height="1590" alt="A tuck-end box dieline at true scale: solid cut lines, dashed fold lines, a hatched glue flap, orange dimension arrows and a legend."></a>
+          <span class="ruler" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">What it does</h2>
+      <ul class="facts">
+        <li><b>True scale.</b> 100 mm on the drawing prints as 100 mm. A test proves it in a real print.</li>
+        <li><b>Six box styles.</b> Tuck-end, mailer, pillow, sleeve and tray, gift box with lid, pyramid.</li>
+        <li><b>Paper thickness counts.</b> The folded box keeps the inside size you asked for.</li>
+        <li><b>Big nets tile.</b> An overview sheet, then true-size sheets with alignment marks.</li>
+        <li><b>Cutting machines.</b> An SVG with separate cut and fold layers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">Ask your agent</h2>
+      <blockquote class="ask">“Make me a tuck-end box for ten tea sachets. Inside it is 70 by 25 by 60 millimetres, and my card is 0.4 mm thick.”</blockquote>
+      <ol class="steps">
+        <li><b>Describe the box.</b><span>The agent asks for the style, the inside size, the unit and the paper thickness.</span></li>
+        <li><b>It writes and checks the file.</b><span>A small JSON file, validated by the engine, with artwork text for each panel.</span></li>
+        <li><b>Print, cut, fold.</b><span>You get one HTML file at true scale, and an SVG for your cutter if you want one.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Every image here is real output from the engine, for the same tea carton. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/tea-tuck-box-kraft.html"><img src="shots/kraft.jpg" width="2248" height="1590" loading="lazy" alt="Kraft theme: off-white stock, black ink, orange dimensions and a kraft glue flap"></a>
+          <figcaption><b>kraft</b> Workbench sheet, orange dimensions, cutting-mat green.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/tea-tuck-box-blueprint.html"><img src="shots/blueprint.jpg" width="2248" height="1590" loading="lazy" alt="Blueprint theme: white lines on deep blue with a grid"></a>
+          <figcaption><b>blueprint</b> White lines on drawing-office blue, 5 mm grid.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/tea-tuck-box-studio.html"><img src="shots/studio.jpg" width="2248" height="1590" loading="lazy" alt="Studio theme: white sheet, red cut lines, blue creases and a heavy headline"></a>
+          <figcaption><b>studio</b> A packaging proof: red cuts, blue creases.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/tea-tuck-box-atelier.html"><img src="shots/atelier.jpg" width="2248" height="1590" loading="lazy" alt="Atelier theme: pale stone paper, aubergine ink and an italic serif title"></a>
+          <figcaption><b>atelier</b> Pale stone paper and an italic serif, for small makers.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/tea-tuck-box-sketch.html"><img src="shots/sketch.jpg" width="2248" height="1590" loading="lazy" alt="Sketch theme: dot-grid paper, pencil lines and a sticky-note legend"></a>
+          <figcaption><b>sketch</b> Dot-grid notebook page, pencil and sticky note.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Six boxes, six styles</h2>
+      <p class="section-lede">Each example is a small JSON file in the repository. The people and shops are made up.</p>
+      <div class="examples">
+        <figure>
+          <a href="examples/tea-tuck-box-kraft.html"><img src="shots/tea-tuck-box.jpg" width="2248" height="1590" loading="lazy" alt="Tuck-end tea carton dieline"></a>
+          <figcaption><b>Tuck-end</b> A carton for ten tea sachets. <span class="links"><a href="examples/tea-tuck-box.svg">SVG</a></span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/zine-mailer-blueprint.html"><img src="shots/zine-mailer.jpg" width="2112" height="1634" loading="lazy" alt="Mailer box overview sheet in the blueprint theme, tiled across five sheets"></a>
+          <figcaption><b>Mailer</b> Too big for one sheet, so it tiles. <span class="links"><a href="examples/zine-mailer.svg">SVG</a></span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/soap-pillow-box-atelier.html"><img src="shots/soap-pillow-box.jpg" width="1588" height="2248" loading="lazy" alt="Pillow box dieline with curved ends in the atelier theme"></a>
+          <figcaption><b>Pillow</b> Curved faces for a bar of soap. <span class="links"><a href="examples/soap-pillow-box.svg">SVG</a></span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/pin-sleeve-tray-sketch.html"><img src="shots/pin-sleeve-tray.jpg" width="2248" height="1590" loading="lazy" alt="Sleeve and tray dieline in the sketch theme"></a>
+          <figcaption><b>Sleeve and tray</b> A matchbox for enamel pins. <span class="links"><a href="examples/pin-sleeve-tray.svg">SVG</a></span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/candle-gift-box-studio.html"><img src="shots/candle-gift-box.jpg" width="2248" height="1590" loading="lazy" alt="Gift box with a separate lid in the studio theme"></a>
+          <figcaption><b>Gift box with lid</b> A base and a lid that slides over it. <span class="links"><a href="examples/candle-gift-box.svg">SVG</a></span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/eid-pyramid-atelier.html"><img src="shots/eid-pyramid.jpg" width="1588" height="2248" loading="lazy" alt="Pyramid box dieline with four triangle faces"></a>
+          <figcaption><b>Pyramid</b> Four triangles that meet at a point. <span class="links"><a href="examples/eid-pyramid.svg">SVG</a></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/papercraft-md
+/plugin install papercraft-md@papercraft-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/papercraft-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/papercraft-md render box.json --out box.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">papercraft</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/papercraft-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

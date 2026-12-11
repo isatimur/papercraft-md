@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/papercraft-md/main/schema/papercraft-md.schema.json",
+  "title": "Fernhill Tea · sample carton",
+  "style": "tuck-end",
+  "units": "mm",
+  "length": 70,
+  "width": 25,
+  "depth": 60,
+  "thickness": 0.4,
+  "panels": {
+    "front": { "text": "FERNHILL TEA" },
+    "back": { "text": "Ten sachets" },
+    "lid": { "text": "OPEN" }
+  },
+  "note": "Fernhill Tea Co. · studio@fernhill.example.com",
+  "theme": "kraft",
+  "paper": "a4"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "papercraft-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent the inside size of a box, get a dieline to print, cut and fold. Install via /plugin marketplace add isatimur/papercraft-md or npx skills add isatimur/papercraft-md.",
+  "plugins": [
+    {
+      "name": "papercraft-md",
+      "source": "./",
+      "description": "papercraft-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/papercraft-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="ok" data-pw="297" data-ph="210" data-sheets="4">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Wick · 灯りのギフト</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;family=Patrick+Hand&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9dcd6;display:flex;flex-direction:column;align-items:center;gap:10mm;padding:10mm 4mm}
+.sheet{--ink:#151515;--paper:#fff;--cut:#151515;--fold:#151515;--glue:#151515;--dim:#444;--accent:#0a7d55;
+  position:relative;flex:none;width:var(--pw);height:var(--ph);padding:8mm;display:grid;
+  grid-template-rows:21mm minmax(0,1fr) 9mm;gap:2.5mm;overflow:hidden;
+  background:var(--paper);color:var(--ink);font-size:3.1mm;line-height:1.25;box-shadow:0 .4mm 1mm rgba(0,0,0,.12),0 4mm 12mm rgba(0,0,0,.16)}
+.sheet-tile{grid-template-rows:8mm minmax(0,1fr) 8mm;gap:2mm}
+.pc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm;min-height:0;overflow:hidden}
+.pc-titles{min-width:0;flex:1 1 auto}
+.pc-kicker,.pc-title,.pc-meta,.pc-note,.pc-where{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-kicker{font-size:2.9mm;font-weight:600}
+.pc-title{font-size:6.2mm;line-height:1.12;font-weight:700}
+.pc-title span{font-weight:400}
+.pc-meta{font-size:3.1mm}
+.pc-legend{flex:none;display:grid;gap:1.1mm;padding:2mm 3mm;border:.3mm solid currentColor;border-radius:1mm;font-size:2.8mm;line-height:1.2}
+.pc-legend div{display:flex;align-items:center;gap:2.5mm;white-space:nowrap}
+.pc-legend svg{width:11mm;height:3.4mm;flex:none;overflow:visible}
+.pc-draw{min-height:0;min-width:0;display:flex;align-items:center;justify-content:center}
+.pc-svg{display:block;overflow:hidden;font-family:inherit}
+.pc-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:6mm;font-size:2.7mm;min-height:0;overflow:hidden}
+.pc-scale{display:flex;align-items:flex-end;gap:2.5mm;flex:none;white-space:nowrap}
+.pc-scalebar{display:block;flex:none;height:2.2mm;border:.25mm solid currentColor;background:repeating-linear-gradient(90deg,currentColor 0 10mm,transparent 10mm 20mm)}
+.pc-note{flex:1 1 auto;min-width:0;text-align:center}
+.pc-page{flex:none;white-space:nowrap}
+.pc-strip{display:flex;align-items:center;justify-content:space-between;gap:5mm;font-size:2.9mm;min-height:0;overflow:hidden}
+.pc-where{min-width:0}
+.pc-where b{font-weight:700}
+.pc-map{flex:none;display:grid;gap:.5mm}
+.pc-map i{display:block;width:3.4mm;height:2.6mm;border:.25mm solid currentColor}
+.pc-map i.on{background:currentColor}
+.pc-cut{fill:none;stroke:var(--cut);stroke-width:calc(.5px / var(--s,1));stroke-linejoin:round;stroke-linecap:round}
+.pc-fold{fill:none;stroke:var(--fold);stroke-width:calc(.3px / var(--s,1));stroke-dasharray:calc(2.2px / var(--s,1)) calc(1.5px / var(--s,1))}
+.pc-glue{stroke:none}
+.pc-hatch{stroke:var(--glue);stroke-width:.3px}
+.pc-hatch-bg{fill:var(--glue-bg,transparent)}
+.pc-art{fill:var(--ink);font-weight:700;letter-spacing:.02em}
+.pc-label{fill:var(--dim);letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.pc-dim,.pc-ext{stroke:var(--dim);stroke-width:.2px;fill:none}
+.pc-arrow{fill:var(--dim)}
+.pc-dimtext{fill:var(--ink);font-size:2.9px}
+.pc-caption{fill:var(--ink);font-size:calc(3.3px / var(--s,1));font-weight:700}
+.pc-join{stroke:var(--accent);stroke-width:.25px;stroke-dasharray:4 1.2 .6 1.2;fill:none}
+.pc-mark circle{fill:none;stroke:var(--accent);stroke-width:.25px}
+.pc-mark line{stroke:var(--accent);stroke-width:.25px}
+.pc-tilebox{fill:none;stroke:var(--accent);stroke-width:calc(.3px / var(--s,1));stroke-dasharray:calc(3px / var(--s,1)) calc(1.4px / var(--s,1))}
+.pc-tileno{fill:var(--accent);font-size:calc(5px / var(--s,1));font-weight:700}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .sheet{zoom:.42}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+body.previews{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:32px;padding:32px 16px}
+@media print{
+  html,body{background:none}
+  body{display:block;padding:0}
+  .sheet{box-shadow:none;break-after:page;page-break-after:always;break-inside:avoid}
+  .sheet:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-sketch{--paper:#fffdf6;--ink:#2b2b33;--cut:#2b2b33;--fold:#e0592a;--glue:#2b2b33;--glue-bg:#ffe873;--dim:#1d5fc4;--accent:#1d5fc4;
+  font-family:"Patrick Hand","Noto Sans Arabic","Noto Sans JP","Comic Sans MS","Segoe Print",cursive;font-size:3.4mm;
+  background-image:radial-gradient(circle,rgba(43,43,51,.28) 0 .22mm,transparent .3mm);background-size:5mm 5mm}
+.theme-sketch .pc-kicker{font-size:3.2mm;color:var(--fold);font-weight:400}
+.theme-sketch .pc-title{font-family:"Caveat","Noto Sans Arabic","Noto Sans JP","Comic Sans MS","Segoe Print",cursive;font-size:9mm;line-height:.95;font-weight:700}
+.theme-sketch .pc-title span{font-weight:500}
+.theme-sketch .pc-meta{font-size:3.2mm;line-height:1.15}
+.theme-sketch .pc-head{overflow:visible}
+.theme-sketch .pc-legend{border:0;border-radius:.3mm;background-color:#ffe873;transform:rotate(1.6deg);box-shadow:.4mm .8mm 1.6mm rgba(0,0,0,.18);font-size:3.1mm;gap:.6mm;margin:.6mm 1mm 0 0}
+.theme-sketch .pc-dimtext{fill:var(--dim);font-size:3.3px}
+.theme-sketch .pc-art{font-family:"Caveat","Noto Sans Arabic","Noto Sans JP","Comic Sans MS","Segoe Print",cursive;font-weight:700}
+.theme-sketch .pc-label{letter-spacing:.08em;font-size:3.2px}
+.theme-sketch .pc-foot,.theme-sketch .pc-strip{font-size:3.1mm}
+
+</style>
+</head>
+<body>
+<section class="sheet theme-sketch sheet-overview" style="--pw:297mm;--ph:210mm;--s:0.45" data-kind="overview">
+<header class="pc-head"><div class="pc-titles"><p class="pc-kicker" dir="auto">Ember &amp; Wick · 灯りのギフト</p><h1 class="pc-title" dir="ltr">Gift box with lid <span>(dieline)</span></h1><p class="pc-meta" dir="ltr">Inside (L × W × D): 85 × 85 × 70 mm</p><p class="pc-meta" dir="ltr">Overview at 45% · not to scale · sheets 2 to 4 are true size</p></div><div class="pc-legend" dir="ltr">
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><line class="pc-cut" x1="0" y1="1.7" x2="11" y2="1.7"/></svg><span>Cut line (cut)</span></div>
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><line class="pc-fold" x1="0" y1="1.7" x2="11" y2="1.7"/></svg><span>Fold line (fold)</span></div>
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><defs><pattern id="hatch-dp0l" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs><rect class="pc-glue" fill="url(#hatch-dp0l)" x="0" y="0" width="11" height="3.4"/><rect class="pc-ext" x="0" y="0" width="11" height="3.4"/></svg><span>Glue flap (glue)</span></div>
+<div><svg viewBox="0 0 11 3.4" aria-hidden="true"><line class="pc-tilebox" x1="0" y1="1.7" x2="11" y2="1.7"/></svg><span>Sheet edge (tile)</span></div>
+</div></header>
+<div class="pc-draw"><svg class="pc-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625.62 354" width="281mm" height="159mm" direction="ltr" role="img" aria-label="Gift box with lid dieline">
+<defs><pattern id="hatch-dp0" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs>
+<g transform="translate(54.81 71)"><text class="pc-caption" x="-27" y="-61">Base · flat size 227 × 226 mm</text><g class="pc-net"><g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp0)" points="70.25,69.45 56.25,68.45 56.25,3.1 70.25,0.6"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="156.75,0.6 170.75,3.1 170.75,68.45 156.75,69.45"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="156.75,156.55 170.75,157.55 170.75,222.9 156.75,225.4"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="70.25,225.4 56.25,222.9 56.25,157.55 70.25,156.55"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M70.25 69.45L70.25 0.6"/><path class="pc-fold" d="M156.75 0.6L156.75 69.45"/><path class="pc-fold" d="M70.25 70.25L156.75 70.25"/><path class="pc-fold" d="M156.75 70.25L156.75 155.75"/><path class="pc-fold" d="M156.75 156.55L156.75 225.4"/><path class="pc-fold" d="M70.25 225.4L70.25 156.55"/><path class="pc-fold" d="M156.75 155.75L70.25 155.75"/><path class="pc-fold" d="M70.25 155.75L70.25 70.25"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M70.25 70.25L70.25 69.45L56.25 68.45L56.25 3.1L70.25 0.6L70.25 0L156.75 0L156.75 0.6L170.75 3.1L170.75 68.45L156.75 69.45L156.75 70.25L227 70.25L227 155.75L156.75 155.75L156.75 156.55L170.75 157.55L170.75 222.9L156.75 225.4L156.75 226L70.25 226L70.25 225.4L56.25 222.9L56.25 157.55L70.25 156.55L70.25 155.75L0 155.75L0 70.25L70.25 70.25Z"/></g>
+<g class="pc-arts"><text class="pc-art" data-panel="front" transform="translate(113.5 190.88) rotate(180)" text-anchor="middle" dominant-baseline="central" font-size="9.32">No. 4 · cedar</text></g></g><g class="pc-grid"><rect class="pc-tilebox" x="-27" y="-57" width="281" height="174"/><text class="pc-tileno" x="-20.32" y="-50.32" dominant-baseline="hanging">2</text><rect class="pc-tilebox" x="-27" y="109" width="281" height="174"/><text class="pc-tileno" x="-20.32" y="115.68" dominant-baseline="hanging">3</text></g></g>
+<g transform="translate(387.56 115.25)"><text class="pc-caption" x="-70.75" y="-22.25">Lid · flat size 139.5 × 137.5 mm</text><g class="pc-net"><g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp0)" points="25.25,24.45 11.25,23.45 11.25,3.1 25.25,0.6"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="114.25,0.6 128.25,3.1 128.25,23.45 114.25,24.45"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="114.25,113.05 128.25,114.05 128.25,134.4 114.25,136.9"/><polygon class="pc-glue" fill="url(#hatch-dp0)" points="25.25,136.9 11.25,134.4 11.25,114.05 25.25,113.05"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M25.25 24.45L25.25 0.6"/><path class="pc-fold" d="M114.25 0.6L114.25 24.45"/><path class="pc-fold" d="M25.25 25.25L114.25 25.25"/><path class="pc-fold" d="M114.25 25.25L114.25 112.25"/><path class="pc-fold" d="M114.25 113.05L114.25 136.9"/><path class="pc-fold" d="M25.25 136.9L25.25 113.05"/><path class="pc-fold" d="M114.25 112.25L25.25 112.25"/><path class="pc-fold" d="M25.25 112.25L25.25 25.25"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M25.25 25.25L25.25 24.45L11.25 23.45L11.25 3.1L25.25 0.6L25.25 0L114.25 0L114.25 0.6L128.25 3.1L128.25 23.45L114.25 24.45L114.25 25.25L139.5 25.25L139.5 112.25L114.25 112.25L114.25 113.05L128.25 114.05L128.25 134.4L114.25 136.9L114.25 137.5L25.25 137.5L25.25 136.9L11.25 134.4L11.25 114.05L25.25 113.05L25.25 112.25L0 112.25L0 25.25L25.25 25.25Z"/></g>
+<g class="pc-arts"><text class="pc-art" data-panel="lid-front" transform="translate(69.75 124.88) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="7.57">Ember &amp; Wick</text><text class="pc-art" data-panel="lid" transform="translate(69.75 68.75) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="14">ありがとう</text></g></g><g class="pc-grid"><rect class="pc-tilebox" x="-70.75" y="-18.25" width="281" height="174"/><text class="pc-tileno" x="-64.07" y="-11.57" dominant-baseline="hanging">4</text></g></g>
+</svg></div>
+<footer class="pc-foot"><div class="pc-scale" dir="ltr"><span>Do not cut this sheet. It shows how the sheets join.</span></div><p class="pc-note" dir="auto">Two parts: glue the tabs of the base first, then the lid.</p><p class="pc-page" dir="ltr">Sheet 1 of 4 · A4 landscape</p></footer>
+</section>
+<section class="sheet sheet-tile theme-sketch" style="--pw:297mm;--ph:210mm" data-kind="tile">
+<header class="pc-strip"><p class="pc-where" dir="auto"><b>Ember &amp; Wick · 灯りのギフト</b> · Base · row 1 of 2, column 1 of 1</p><div class="pc-map" style="grid-template-columns:repeat(1,auto)" aria-hidden="true"><i class="on"></i><i></i></div></header>
+<div class="pc-draw"><svg class="pc-svg" data-true="1" xmlns="http://www.w3.org/2000/svg" viewBox="-27 -57 281 174" width="281mm" height="174mm" direction="ltr" role="img" aria-label="Base, tile 1">
+<defs><pattern id="hatch-dp1" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs>
+<g class="pc-net"><g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp1)" points="70.25,69.45 56.25,68.45 56.25,3.1 70.25,0.6"/><polygon class="pc-glue" fill="url(#hatch-dp1)" points="156.75,0.6 170.75,3.1 170.75,68.45 156.75,69.45"/><polygon class="pc-glue" fill="url(#hatch-dp1)" points="156.75,156.55 170.75,157.55 170.75,222.9 156.75,225.4"/><polygon class="pc-glue" fill="url(#hatch-dp1)" points="70.25,225.4 56.25,222.9 56.25,157.55 70.25,156.55"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M70.25 69.45L70.25 0.6"/><path class="pc-fold" d="M156.75 0.6L156.75 69.45"/><path class="pc-fold" d="M70.25 70.25L156.75 70.25"/><path class="pc-fold" d="M156.75 70.25L156.75 155.75"/><path class="pc-fold" d="M156.75 156.55L156.75 225.4"/><path class="pc-fold" d="M70.25 225.4L70.25 156.55"/><path class="pc-fold" d="M156.75 155.75L70.25 155.75"/><path class="pc-fold" d="M70.25 155.75L70.25 70.25"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M70.25 70.25L70.25 69.45L56.25 68.45L56.25 3.1L70.25 0.6L70.25 0L156.75 0L156.75 0.6L170.75 3.1L170.75 68.45L156.75 69.45L156.75 70.25L227 70.25L227 155.75L156.75 155.75L156.75 156.55L170.75 157.55L170.75 222.9L156.75 225.4L156.75 226L70.25 226L70.25 225.4L56.25 222.9L56.25 157.55L70.25 156.55L70.25 155.75L0 155.75L0 70.25L70.25 70.25Z"/></g>
+<g class="pc-arts"><text class="pc-label" transform="translate(113.5 35.13) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Back</text><text class="pc-label" transform="translate(191.88 113) rotate(90)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Right</text><text class="pc-art" data-panel="front" transform="translate(113.5 190.88) rotate(180)" text-anchor="middle" dominant-baseline="central" font-size="9.32">No. 4 · cedar</text><text class="pc-label" transform="translate(35.13 113) rotate(270)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Left</text><text class="pc-label" transform="translate(113.5 113) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Base</text></g></g>
+<g class="pc-marks"><line class="pc-join" x1="-27" y1="113" x2="254" y2="113"/><g class="pc-mark" transform="translate(29.2 113)"><circle r="1.8"/><line x1="-3.2" y1="0" x2="3.2" y2="0"/><line x1="0" y1="-3.2" x2="0" y2="3.2"/></g><g class="pc-mark" transform="translate(113.5 113)"><circle r="1.8"/><line x1="-3.2" y1="0" x2="3.2" y2="0"/><line x1="0" y1="-3.2" x2="0" y2="3.2"/></g><g class="pc-mark" transform="translate(197.8 113)"><circle r="1.8"/><line x1="-3.2" y1="0" x2="3.2" y2="0"/><line x1="0" y1="-3.2" x2="0" y2="3.2"/></g></g>
+</svg></div>
+<footer class="pc-foot"><div class="pc-scale"><span class="pc-scalebar" data-mm="50" style="width:50mm"></span><span>50 mm</span></div><p class="pc-note">Print at 100%. Trim on the dot-dash lines, match the round marks, then tape.</p><p class="pc-page">Sheet 2 of 4 · A4 landscape</p></footer>
+</section>
+<section class="sheet sheet-tile theme-sketch" style="--pw:297mm;--ph:210mm" data-kind="tile">
+<header class="pc-strip"><p class="pc-where" dir="auto"><b>Ember &amp; Wick · 灯りのギフト</b> · Base · row 2 of 2, column 1 of 1</p><div class="pc-map" style="grid-template-columns:repeat(1,auto)" aria-hidden="true"><i></i><i class="on"></i></div></header>
+<div class="pc-draw"><svg class="pc-svg" data-true="1" xmlns="http://www.w3.org/2000/svg" viewBox="-27 109 281 174" width="281mm" height="174mm" direction="ltr" role="img" aria-label="Base, tile 2">
+<defs><pattern id="hatch-dp2" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs>
+<g class="pc-net"><g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp2)" points="70.25,69.45 56.25,68.45 56.25,3.1 70.25,0.6"/><polygon class="pc-glue" fill="url(#hatch-dp2)" points="156.75,0.6 170.75,3.1 170.75,68.45 156.75,69.45"/><polygon class="pc-glue" fill="url(#hatch-dp2)" points="156.75,156.55 170.75,157.55 170.75,222.9 156.75,225.4"/><polygon class="pc-glue" fill="url(#hatch-dp2)" points="70.25,225.4 56.25,222.9 56.25,157.55 70.25,156.55"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M70.25 69.45L70.25 0.6"/><path class="pc-fold" d="M156.75 0.6L156.75 69.45"/><path class="pc-fold" d="M70.25 70.25L156.75 70.25"/><path class="pc-fold" d="M156.75 70.25L156.75 155.75"/><path class="pc-fold" d="M156.75 156.55L156.75 225.4"/><path class="pc-fold" d="M70.25 225.4L70.25 156.55"/><path class="pc-fold" d="M156.75 155.75L70.25 155.75"/><path class="pc-fold" d="M70.25 155.75L70.25 70.25"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M70.25 70.25L70.25 69.45L56.25 68.45L56.25 3.1L70.25 0.6L70.25 0L156.75 0L156.75 0.6L170.75 3.1L170.75 68.45L156.75 69.45L156.75 70.25L227 70.25L227 155.75L156.75 155.75L156.75 156.55L170.75 157.55L170.75 222.9L156.75 225.4L156.75 226L70.25 226L70.25 225.4L56.25 222.9L56.25 157.55L70.25 156.55L70.25 155.75L0 155.75L0 70.25L70.25 70.25Z"/></g>
+<g class="pc-arts"><text class="pc-label" transform="translate(113.5 35.13) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Back</text><text class="pc-label" transform="translate(191.88 113) rotate(90)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Right</text><text class="pc-art" data-panel="front" transform="translate(113.5 190.88) rotate(180)" text-anchor="middle" dominant-baseline="central" font-size="9.32">No. 4 · cedar</text><text class="pc-label" transform="translate(35.13 113) rotate(270)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Left</text><text class="pc-label" transform="translate(113.5 113) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Base</text></g></g>
+<g class="pc-marks"><line class="pc-join" x1="-27" y1="113" x2="254" y2="113"/><g class="pc-mark" transform="translate(29.2 113)"><circle r="1.8"/><line x1="-3.2" y1="0" x2="3.2" y2="0"/><line x1="0" y1="-3.2" x2="0" y2="3.2"/></g><g class="pc-mark" transform="translate(113.5 113)"><circle r="1.8"/><line x1="-3.2" y1="0" x2="3.2" y2="0"/><line x1="0" y1="-3.2" x2="0" y2="3.2"/></g><g class="pc-mark" transform="translate(197.8 113)"><circle r="1.8"/><line x1="-3.2" y1="0" x2="3.2" y2="0"/><line x1="0" y1="-3.2" x2="0" y2="3.2"/></g></g>
+</svg></div>
+<footer class="pc-foot"><div class="pc-scale"><span class="pc-scalebar" data-mm="50" style="width:50mm"></span><span>50 mm</span></div><p class="pc-note">Print at 100%. Trim on the dot-dash lines, match the round marks, then tape.</p><p class="pc-page">Sheet 3 of 4 · A4 landscape</p></footer>
+</section>
+<section class="sheet sheet-tile theme-sketch" style="--pw:297mm;--ph:210mm" data-kind="tile">
+<header class="pc-strip"><p class="pc-where" dir="auto"><b>Ember &amp; Wick · 灯りのギフト</b> · Lid · row 1 of 1, column 1 of 1</p><div class="pc-map" style="grid-template-columns:repeat(1,auto)" aria-hidden="true"><i class="on"></i></div></header>
+<div class="pc-draw"><svg class="pc-svg" data-true="1" xmlns="http://www.w3.org/2000/svg" viewBox="-70.75 -18.25 281 174" width="281mm" height="174mm" direction="ltr" role="img" aria-label="Lid, tile 1">
+<defs><pattern id="hatch-dp3" patternUnits="userSpaceOnUse" width="2.2" height="2.2" patternTransform="rotate(45)"><rect class="pc-hatch-bg" width="2.2" height="2.2"/><line class="pc-hatch" x1="0" y1="0" x2="0" y2="2.2"/></pattern></defs>
+<g class="pc-net"><g class="pc-glues"><polygon class="pc-glue" fill="url(#hatch-dp3)" points="25.25,24.45 11.25,23.45 11.25,3.1 25.25,0.6"/><polygon class="pc-glue" fill="url(#hatch-dp3)" points="114.25,0.6 128.25,3.1 128.25,23.45 114.25,24.45"/><polygon class="pc-glue" fill="url(#hatch-dp3)" points="114.25,113.05 128.25,114.05 128.25,134.4 114.25,136.9"/><polygon class="pc-glue" fill="url(#hatch-dp3)" points="25.25,136.9 11.25,134.4 11.25,114.05 25.25,113.05"/></g>
+<g class="pc-folds"><path class="pc-fold" d="M25.25 24.45L25.25 0.6"/><path class="pc-fold" d="M114.25 0.6L114.25 24.45"/><path class="pc-fold" d="M25.25 25.25L114.25 25.25"/><path class="pc-fold" d="M114.25 25.25L114.25 112.25"/><path class="pc-fold" d="M114.25 113.05L114.25 136.9"/><path class="pc-fold" d="M25.25 136.9L25.25 113.05"/><path class="pc-fold" d="M114.25 112.25L25.25 112.25"/><path class="pc-fold" d="M25.25 112.25L25.25 25.25"/></g>
+<g class="pc-cuts"><path class="pc-cut" d="M25.25 25.25L25.25 24.45L11.25 23.45L11.25 3.1L25.25 0.6L25.25 0L114.25 0L114.25 0.6L128.25 3.1L128.25 23.45L114.25 24.45L114.25 25.25L139.5 25.25L139.5 112.25L114.25 112.25L114.25 113.05L128.25 114.05L128.25 134.4L114.25 136.9L114.25 137.5L25.25 137.5L25.25 136.9L11.25 134.4L11.25 114.05L25.25 113.05L25.25 112.25L0 112.25L0 25.25L25.25 25.25Z"/></g>
+<g class="pc-arts"><text class="pc-label" transform="translate(69.75 12.63) rotate(180)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Back</text><text class="pc-label" transform="translate(126.88 68.75) rotate(270)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Right</text><text class="pc-art" data-panel="lid-front" transform="translate(69.75 124.88) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="7.57">Ember &amp; Wick</text><text class="pc-label" transform="translate(12.63 68.75) rotate(90)" text-anchor="middle" dominant-baseline="central" font-size="2.5">Left</text><text class="pc-art" data-panel="lid" transform="translate(69.75 68.75) rotate(0)" text-anchor="middle" dominant-baseline="central" font-size="14">ありがとう</text></g></g>
+<g class="pc-marks"></g>
+</svg></div>
+<footer class="pc-foot"><div class="pc-scale"><span class="pc-scalebar" data-mm="50" style="width:50mm"></span><span>50 mm</span></div><p class="pc-note">Print at 100%. Trim on the dot-dash lines, match the round marks, then tape.</p><p class="pc-page">Sheet 4 of 4 · A4 landscape</p></footer>
+</section>
+</body>
+</html>

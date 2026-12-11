@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "papercraft-md",
+  "displayName": "Papercraft",
+  "version": "0.1.0",
+  "description": "Give your agent the inside size of a box, get a dieline to print, cut and fold. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/papercraft-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/papercraft-md/",
+  "repository": "https://github.com/isatimur/papercraft-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

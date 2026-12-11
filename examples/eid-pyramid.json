@@ -1,0 +1,17 @@
+{
+  "title": "علبة حلوى العيد",
+  "style": "pyramid",
+  "units": "mm",
+  "length": 50,
+  "width": 50,
+  "depth": 52,
+  "thickness": 0.3,
+  "panels": {
+    "front": { "text": "عيد مبارك", "color": "#f2dfa8" },
+    "base": { "text": "حلوى اللوز" }
+  },
+  "note": "مخبز الياسمين · orders@yasmin-bakery.example.com",
+  "theme": "atelier",
+  "paper": "a4",
+  "lang": "ar"
+}

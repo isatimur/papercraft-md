@@ -1,0 +1,16 @@
+name: Release
+
+# Push a tag such as v0.1.0. The tag must match package.json.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write   # create the GitHub release
+  id-token: write   # npm provenance
+
+jobs:
+  release:
+    # Tag check, tests, repo check, npm publish, GitHub release. The job lives in skill-kit.
+    uses: isatimur/skill-kit/.github/workflows/product-release.yml@v1
+    secrets: inherit

@@ -1,0 +1,16 @@
+{
+  "title": "Juniper & Salt · guest soap",
+  "style": "pillow",
+  "units": "mm",
+  "length": 95,
+  "width": 70,
+  "depth": 26,
+  "thickness": 0.3,
+  "panels": {
+    "front": { "text": "Juniper & Salt", "color": "#dfe9e2" },
+    "back": { "text": "Savon à la main" }
+  },
+  "note": "One bar, 40 g. Made up for the Harbour Lane market stall.",
+  "theme": "atelier",
+  "paper": "a4"
+}

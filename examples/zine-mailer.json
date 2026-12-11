@@ -1,0 +1,16 @@
+{
+  "title": "Tide Table Press · zine mailer",
+  "style": "mailer",
+  "units": "in",
+  "length": 6,
+  "width": 4.5,
+  "depth": 1.25,
+  "thickness": 0.02,
+  "panels": {
+    "lid": { "text": "TIDE TABLE PRESS" },
+    "front": { "text": "Issue 12" }
+  },
+  "note": "Ships flat. Tide Table Press, 14 Quay Row · 555-0142",
+  "theme": "blueprint",
+  "paper": "letter"
+}
