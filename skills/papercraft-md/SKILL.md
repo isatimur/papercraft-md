@@ -108,3 +108,11 @@ Tell the user the output paths, the style, the theme, the paper, the number of s
 - **The net needs many sheets.** Use `--paper a3`, or accept the tiles.
 - **Fonts look plain offline.** Themes load Google Fonts. `--no-webfonts` skips the font link.
 - **A panel is upside down.** It is not: panel text turns so it reads upright once the box is folded.
+
+## Related skills
+
+When the job grows past papercraft-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/papercraft-md.
+
+- `cardgame-md`, when the box holds a card game: `/plugin install cardgame-md@artifacts`
+- `label-md`, when the box needs a label: `/plugin install label-md@artifacts`
+- `gameboard-md`, when the box holds a board game: `/plugin install gameboard-md@artifacts`
